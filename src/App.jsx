@@ -4,6 +4,7 @@ import "aos/dist/aos.css";
 import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
+import About from "./components/Hero/About";
 const App = () => {
   const [darkMode, setDarkMode] = useState(true);
 
@@ -37,6 +38,7 @@ const App = () => {
       >
         <Navbar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
         <Hero  />
+       <About />
       </div>
     </>
   );

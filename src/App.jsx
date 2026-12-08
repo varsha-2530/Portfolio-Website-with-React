@@ -5,6 +5,11 @@ import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import About from "./components/Hero/About";
+import Skills from "./components/Hero/Skills";
+import Certificates from "./components/Hero/Certificates";
+import Projects from "./components/Hero/Projects";
+import Contact from "./components/Hero/Contact";
+import Footer from "./components/Hero/Footer";
 const App = () => {
   const [darkMode, setDarkMode] = useState(true);
 
@@ -39,6 +44,11 @@ const App = () => {
         <Navbar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
         <Hero  />
        <About />
+       <Skills />
+       <Certificates />
+       <Projects />
+       <Contact />
+       <Footer />
       </div>
     </>
   );
